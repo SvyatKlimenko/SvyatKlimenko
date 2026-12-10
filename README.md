@@ -10,4 +10,4 @@ WordPress & React developer based in Vlorë, Albania. I have been building comme
 
 ## Contact
 
-[Portfolio](https://sviatdev.com) · [LinkedIn](https://www.linkedin.com/in/sviatoslavklymenko) · [CV (PDF)](https://sviatdev.com/resume.pdf)
+[Portfolio](https://sviatdev.com) · [LinkedIn](https://www.linkedin.com/in/sviatoslav-klymenko/) · [CV (PDF)](https://sviatdev.com/resume.pdf)
